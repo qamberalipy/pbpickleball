@@ -33,7 +33,13 @@
             "addressRegion": "FL",
             "postalCode": "33426",
             "addressCountry": "US"
-        }
+        },
+        "sameAs": [
+            "https://www.facebook.com/gopbacademy",
+            "https://www.instagram.com/gopbacademy",
+            "https://www.linkedin.com/company/go-pickleball-academy/",
+            "https://www.youtube.com/@gopbacademy"
+        ]
     }
     </script>
 

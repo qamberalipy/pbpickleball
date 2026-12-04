@@ -245,6 +245,7 @@ input:focus-visible {
 .ann-social.si-fb { background: #3b5998; }
 .ann-social.si-ig { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
 .ann-social.si-yt { background: #ff0000; }
+.ann-social.si-li { background: #0a66c2; }
 
 /* ---------- Header ---------- */
 header {
@@ -1408,6 +1409,10 @@ footer {
 
 .si-yt {
     background-color: #ff0000;
+}
+
+.si-li {
+    background-color: #0a66c2;
 }
 
 .newsletter-form {
@@ -2826,6 +2831,7 @@ header .header-actions {
 .ct-social-link.si-fb { background: #3b5998; }
 .ct-social-link.si-ig { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
 .ct-social-link.si-yt { background: #ff0000; }
+.ct-social-link.si-li { background: #0a66c2; }
 
 /* Responsive adjustments for new padding */
 @media (max-width: 768px) {
